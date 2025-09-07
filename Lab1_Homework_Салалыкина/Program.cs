@@ -74,7 +74,7 @@
             Console.WriteLine();
             Console.WriteLine("Температура за окном:");
             Console.WriteLine($"- В Цельсиях: {f}°C");
-            Console.WriteLine($"- В Фаренгейтах: {f:F0}°F"); 
+            Console.WriteLine($"- В Фаренгейтах: {f}°F"); 
             Console.WriteLine();
             Console.WriteLine("=== КОНЕЦ ПРОФИЛЯ ===");
             */
